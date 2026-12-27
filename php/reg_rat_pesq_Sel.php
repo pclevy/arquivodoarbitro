@@ -855,7 +855,7 @@ body > center > font {
 
 <font size="2">
     <b>Pesquisa de Enxadristas</b>&nbsp;
-    <font color="red">(outubro/2026, V. 1.2)</font>
+    <font color="red">(outubro/2026, V. 1.5)</font>
 </font>
 <br>
 
